@@ -1,0 +1,97 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# PowerShell
+*.ps1xml
+
+# Azure CLI
+.azure/
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Backup files
+*.bak
+*.backup
+
+# Azure specific
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Helm
+charts/*/charts/
+charts/*/requirements.lock
+
+# Local configuration overrides
+config.local.yaml
+values.local.yaml
+
+# Build outputs
+dist/
+build/
+out/
+
+# Package manager lock files (include these in real projects)
+# package-lock.json
+# yarn.lock
+
+# Security sensitive files
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets.yaml
